@@ -1,107 +1,169 @@
-# BotLeague - AI Shopping Assistant Frontend
+# BotLeague - Robotics Arena Platform
 
-A modern, responsive frontend implementation of the BotLeague platform created as part of the Full Stack Developer Intern assignment for BotMakers Pvt Ltd.
+A modern, responsive frontend application developed as part of the Full Stack Developer Intern assignment for BotMakers Pvt Ltd.
 
-## 🚀 Project Overview
+The project is built using React, TypeScript, and Vite, focusing on creating a visually appealing user experience inspired by robotics, esports, and competitive technology platforms.
 
-BotLeague is a robotics and AI-focused platform that showcases events, programs, rankings, and community engagement through a visually appealing and responsive user interface.
+---
 
-This project was developed based on the provided Figma design and focuses on delivering a pixel-perfect, responsive, and interactive user experience.
+## 🚀 Live Features
 
-## ✨ Features
+- Responsive Navigation Bar
+- Modern Hero Section
+- Robotics-Themed Landing Page
+- Call-to-Action Buttons
+- Mobile Responsive Design
+- Component-Based Architecture
+- Fast Vite Development Environment
+- TypeScript Support
 
-- Responsive Navbar
-- Hero Section with Robotics Theme
-- Modern UI inspired by esports and robotics platforms
-- Mobile-Friendly Layout
-- Reusable Components
-- Smooth Navigation Experience
-- Clean and Maintainable Code Structure
+---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-- React.js
+- React
+- TypeScript
 - Vite
-- JavaScript
-- HTML5
-- CSS3
-- Tailwind CSS (if used)
+- Tailwind CSS
+- Bun / npm
+- ESLint
+- Prettier
 
-## 📂 Project Structure
+---
 
-```bash
-src/
-├── components/
-├── pages/
-├── assets/
-├── styles/
-├── App.jsx
-└── main.jsx
+## 📁 Project Structure
+
+```text
+bot_arena/
+│
+├── src/
+│   ├── components/
+│   ├── assets/
+│   ├── pages/
+│   └── main.tsx
+│
+├── node_modules/
+├── .gitignore
+├── .prettierrc
+├── .prettierignore
+├── eslint.config.js
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── vite.config.ts
+├── bun.lock
+└── bunfig.toml
 ```
+
+---
 
 ## ⚙️ Installation
 
-Clone the repository:
+### Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/bot_arena.git
+git clone https://github.com/gamea333/bot_arena.git
 ```
 
-Navigate to the project directory:
+### Navigate to Project
 
 ```bash
 cd bot_arena
 ```
 
-Install dependencies:
+### Install Dependencies
+
+Using npm:
 
 ```bash
 npm install
 ```
 
-Run the development server:
+or using Bun:
+
+```bash
+bun install
+```
+
+---
+
+## ▶️ Run Development Server
+
+Using npm:
 
 ```bash
 npm run dev
 ```
 
-Build for production:
+Using Bun:
+
+```bash
+bun run dev
+```
+
+---
+
+## 🏗 Build for Production
 
 ```bash
 npm run build
 ```
 
-## 🎯 Assignment Objective
+or
 
-The goal of this assignment was to implement the provided Figma design into a fully functional frontend application while maintaining:
-
-- Responsive Design
-- Clean Code Practices
-- Component Reusability
-- Performance Optimization
-- User-Friendly Experience
-
-## 📸 Preview
-
-### Home Page
-
-- Modern esports-inspired navigation
-- Robotics-themed hero section
-- Call-to-action buttons
-- Responsive layout across devices
-
-## 🔗 Figma Reference
-
-Design provided by BotMakers Pvt Ltd for the Full Stack Developer Intern assignment.
-
-## 👨‍💻 Developer
-
-**Aditya**
-
-B.Tech Computer Science Engineering
-
-GitHub: https://github.com/yourusername
+```bash
+bun run build
+```
 
 ---
 
-This project was developed as part of the BotMakers Pvt Ltd internship assessment.
+## 🎯 Assignment Objective
+
+This project was developed as part of the selection process for the **Full Stack Developer Intern** role at **BotMakers Pvt Ltd**.
+
+The objective was to convert the provided Figma design into a responsive and production-ready frontend application while maintaining:
+
+- Clean code practices
+- Reusable components
+- Responsive layouts
+- Modern UI/UX principles
+- Performance optimization
+
+---
+
+## 📸 Screenshots
+
+### Home Page
+
+Add screenshots here after deployment:
+
+```text
+screenshots/
+├── homepage.png
+├── mobile-view.png
+└── desktop-view.png
+```
+
+---
+
+## 🔗 Design Reference
+
+Figma Design:
+
+https://www.figma.com/design/9iGNHKi7vwCCnPrBLwwQxc/AI-Shopping-Assistant
+
+---
+
+## 👨‍💻 Developer
+
+Aditya Singh Mehra
+
+B.Tech Computer Science Engineering
+
+GitHub: https://github.com/gamea333
+
+---
+
+## 📄 License
+
+This project was created solely for internship assessment and educational purposes.
